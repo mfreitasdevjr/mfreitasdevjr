@@ -1,6 +1,6 @@
 # 👋 Olá, eu sou o Moacir!
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas**, com foco em **Cybersecurity**, especialmente nas áreas de **Blue Team**, **Linux Security** e interesse em **Cloud Security**.
+🎓 Estudante de **Análise e Desenvolvimento de Sistemas**, com foco em **Cybersecurity**, especialmente nas áreas de **Blue Team**, **Linux Security** e **Cloud Security**.
 
 🛡️ Buscando minha primeira oportunidade de estágio para desenvolver habilidades práticas em monitoramento, análise de logs, hardening de sistemas Linux e resposta a incidentes.
 
@@ -112,11 +112,11 @@ Acredito que a melhor forma de aprender é combinando teoria e prática. Por iss
 
 Tenho interesse especial por:
 
+* Cloud Security
 * Blue Team
 * Linux Security
 * SIEM
 * Monitoramento de Segurança
-* Cloud Security
 
 ---
 
